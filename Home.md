@@ -1,1 +1,1 @@
-Welcome to the record wiki!
+# [포스트 페이지](https://github.com/bboriji/record/wiki/Post-Page)

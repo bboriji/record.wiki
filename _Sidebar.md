@@ -1,4 +1,4 @@
-<p><font size:"10">Record</font></p>
+<p><font size="10">Record</font></p>
 
 ### [개요](https://github.com/bboriji/record/wiki/개요)
 ### [기획서](https://github.com/bboriji/record/wiki/기획서)

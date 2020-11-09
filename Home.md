@@ -6,7 +6,7 @@ Record는 개인화된 블로그 플랫폼 서비스를 제공해주는 프로�
   * 전체 포스트 목록을 불러오는 로직 작성
   * 포스트 카드 형태로 글 목록 제공
   * 포스트 카드들을 리스트 형태로 전체 뷰에 그려지도록 구현
-  ### [Post List](https://github.com/bboriji/record/wiki/Post-Page)
+  - [Post List](https://github.com/bboriji/record/wiki/Post-Page)
 
 2. 포스트 내용
   * 단일 포스트를 서버에서 불러오는 로직 작성

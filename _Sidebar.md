@@ -8,12 +8,12 @@
 <details>
   <summary>Frontend</summary>
 
-### *[Post List](https://github.com/bboriji/record/wiki/Post-List)
-### *[Post Contents](https://github.com/bboriji/record/wiki/Post-Contents)
-### *[User Profile](https://github.com/bboriji/record/wiki/User-Profile)
-### * [Post Edit](https://github.com/bboriji/record/wiki/Post-Edit)
-### * [User Edit](https://github.com/bboriji/record/wiki/User-Edit)
-### * [Sign up & Sign in](https://github.com/bboriji/record/wiki/Sign-up&Sign-in)
+### ●[Post List](https://github.com/bboriji/record/wiki/Post-List)
+### ●[Post Contents](https://github.com/bboriji/record/wiki/Post-Contents)
+### ●[User Profile](https://github.com/bboriji/record/wiki/User-Profile)
+### ●[Post Edit](https://github.com/bboriji/record/wiki/Post-Edit)
+### ●[User Edit](https://github.com/bboriji/record/wiki/User-Edit)
+### ●[Sign up & Sign in](https://github.com/bboriji/record/wiki/Sign-up&Sign-in)
 
 </details>
 

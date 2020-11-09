@@ -1,4 +1,5 @@
-**Record**
+<p><font size:"3">Record</font></p>
+
 ### [개요](https://github.com/bboriji/record/wiki/개요)
 ### [기획서](https://github.com/bboriji/record/wiki/기획서)
 ### [개발 일기](https://github.com/bboriji/record/wiki/개발-일기)

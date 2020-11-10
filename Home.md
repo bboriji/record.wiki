@@ -34,6 +34,8 @@ Record는 개인화된 블로그 플랫폼 서비스를 제공해주는 프로�
 
 ## Backend
 
+[API 명세](https://github.com/bboriji/record/wiki/API-%EB%AA%85%EC%84%B8)
+
 1. 유저가 작성한 포스트들을 관계를 맺어 저장
 
 2. 포스트 수정 시 DB에 있는 포스트에 대한 정보도 수정

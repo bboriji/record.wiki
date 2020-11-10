@@ -3,7 +3,7 @@
 ### 전체 포스트를 불러옴 
 `GET /posts`
 
-```json
+```js
 [
   {
     "id" : Number,
@@ -21,7 +21,7 @@
 `GET /post/:id`
 
 
-```json
+```js
 {
   "id" : Number,
   "contents" : String,
@@ -37,7 +37,7 @@
 ### 특정 유저의 정보를 불러옴
 `GET /user/:id`
 
-```json
+```js
 {
   "id" : Number,
   "email" : String,
@@ -53,7 +53,7 @@
 ### 특정 유저의 포스트를 불러옴
 `GET /user/:id/posts`
 
-```json
+```js
 [
   {
     "id" : Number,

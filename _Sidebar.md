@@ -8,19 +8,19 @@
 <details>
   <summary>Frontend</summary>
 
-##### ● [Post List](https://github.com/bboriji/record/wiki/Post-List)
-##### ● [Post Contents](https://github.com/bboriji/record/wiki/Post-Contents)
-##### ● [User Profile](https://github.com/bboriji/record/wiki/User-Profile)
-##### ● [Post Edit](https://github.com/bboriji/record/wiki/Post-Edit)
-##### ● [User Edit](https://github.com/bboriji/record/wiki/User-Edit)
-##### ● [Sign up & Sign in](https://github.com/bboriji/record/wiki/Sign-up&Sign-in)
+#### ● [Post List](https://github.com/bboriji/record/wiki/Post-List)
+#### ● [Post Contents](https://github.com/bboriji/record/wiki/Post-Contents)
+#### ● [User Profile](https://github.com/bboriji/record/wiki/User-Profile)
+#### ● [Post Edit](https://github.com/bboriji/record/wiki/Post-Edit)
+#### ● [User Edit](https://github.com/bboriji/record/wiki/User-Edit)
+#### ● [Sign up & Sign in](https://github.com/bboriji/record/wiki/Sign-up&Sign-in)
 
 </details>
 
 <details>
   <summary>Backend</summary>
 
-##### ● [API 명세](https://github.com/bboriji/record/wiki/API-%EB%AA%85%EC%84%B8)
+#### ● [API 명세](https://github.com/bboriji/record/wiki/API-%EB%AA%85%EC%84%B8)
 
 
 </details>

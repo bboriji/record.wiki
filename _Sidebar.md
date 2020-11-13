@@ -6,7 +6,7 @@
 
 # Feature
 <details>
-  <summary><b>Frontend</b></summary>
+  <summary><b>##Frontend</b></summary>
 
 #### ● [Post List](https://github.com/bboriji/record/wiki/Post-List)
 #### ● [Post Contents](https://github.com/bboriji/record/wiki/Post-Contents)
@@ -18,7 +18,7 @@
 </details>
 
 <details>
-  <summary><b>Backend</b></summary>
+  <summary><b>##Backend</b></summary>
 
 #### ● [API 명세](https://github.com/bboriji/record/wiki/API-%EB%AA%85%EC%84%B8)
 

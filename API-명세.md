@@ -66,3 +66,47 @@
   }
 ]
 ```
+
+### 로그인을 시도함
+`POST /login`
+
+```js
+// Request Body
+{
+  "email": String,
+  "passwd": String,
+}
+
+// Response Body
+{
+  // User Object
+  // Auth Token
+}
+```
+
+### 회원가입
+`POST /register`
+
+```js
+// Request Body
+{
+  "email": String,
+  "passwd": String,
+  "name": String
+}
+
+// Response Body
+{
+  // User Object
+}
+```
+
+### 본인을 확인함
+`POST /me`
+
+```js
+// Response Body
+{
+  // User Object
+}
+```

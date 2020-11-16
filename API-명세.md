@@ -51,7 +51,7 @@
 ```
 
 ### 특정 유저의 포스트를 불러옴
-`GET /user/:id/posts`
+`GET /user/:userid/posts`
 
 ```js
 [

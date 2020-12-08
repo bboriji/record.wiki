@@ -34,6 +34,37 @@
 ```
 
 
+### 특정 포스트를 삭제함
+`DELETE /post/:id`
+
+```js
+204
+```
+
+### 포스트를 작성, 수정함
+`POST /post/write`
+
+
+```js
+// Request Body
+{
+  "postid" : Number | Null, 
+  "title" : String, 
+  "contents" : String
+}
+// Response Body
+{
+  "id" : Number,
+  "contents" : String,
+  "title" : String,
+  "userid" : Number,
+  "createdAt" : Date | Null,
+  "updatedAt" : Date | Null,
+  "deletedAt" : Date | Null
+}
+```
+
+
 ### 특정 유저의 정보를 불러옴
 `GET /user/:id`
 
@@ -67,6 +98,22 @@
 ]
 ```
 
+### 특정 유저의 프로필을 수정함
+`POST /user/edit`
+
+```js
+// Request Body
+{
+  "profile" : String, 
+  "githubLink" : String, 
+  "name" : String 
+}
+// Response Body
+{
+  // User Object
+}
+```
+
 ### 로그인을 시도함
 `POST /login`
 
@@ -82,6 +129,13 @@
   // User Object
   // Auth Token
 }
+```
+
+### 로그아웃
+`POST /logout`
+
+```js
+204
 ```
 
 ### 회원가입
@@ -101,7 +155,7 @@
 }
 ```
 
-### 본인을 확인함
+### 로그인된 사용자의 정보를 가져올 수 있음
 `POST /me`
 
 ```js
